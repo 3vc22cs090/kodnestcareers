@@ -1,0 +1,19 @@
+{
+  "name": "kodnestcareers-monorepo",
+  "version": "0.0.1",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "pnpm dev:web",
+    "dev:web": "pnpm --filter @kodnestcareers/web dev",
+    "dev:worker": "pnpm --filter @kodnestcareers/worker dev",
+    "lint": "echo \"No lint step configured yet\"",
+    "test": "echo \"No tests configured yet\"",
+    "docker:up": "docker compose -f docker-compose.local.yml up -d",
+    "docker:down": "docker compose -f docker-compose.local.yml down",
+    "docker:reset": "docker compose -f docker-compose.local.yml down -v && docker compose -f docker-compose.local.yml up -d"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build / output
+dist/
+.build/
+.next/
+coverage/
+output/
+tmp/
+
+# Logs / caches
+*.log
+.cache/
+.tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env (keep .env.example)
+.env
+.env.local
+.env.*.local
